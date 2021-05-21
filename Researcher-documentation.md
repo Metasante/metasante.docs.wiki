@@ -12,10 +12,10 @@ Welcome to the Métasanté wiki!
 ## Connect to REDCap
 Métasanté projects are hosted by Unisanté at this [link](https://redcap.unisante.ch/). Log in with your email and password that has been set for REDCap. If you don't have a username or password or have forgotten it, please contact the [Project manager](mailto:stephane.joost@metasante.ch). 
 
-If you've been able to log in, you should have access to [Métasanté projects](https://redcap.unisante.ch/index.php?action=myprojects). Please click on **Métasanté 2** project and you can start designing your first survey !
+If you've been able to log in, you should have access to [Métasanté projects](https://redcap.unisante.ch/index.php?action=myprojects). Please click on **Métasanté 2** project and you can start designing your first survey!
  
 ## Survey design
-This wiki does not intend to give a full documentation of REDCap, but intends to give the workflow to follow for deploying a new survey on the [Métasanté platform](https://metasante.ch). The official REDCap documentation and resources can be found in the [REDCap resources](#redcap-resources) paragraph.  
+This wiki does not intend to give a full documentation of REDCap but intends to give the workflow to follow for deploying a new survey on the [Métasanté platform](https://metasante.ch). The official REDCap documentation and resources can be found in the [REDCap resources](#redcap-resources) paragraph.  
 
 ### Create a new survey
 You are ready to create your first survey. Click on the Designer button (left side of the page, under **Project Home and Design** menu) and create a new survey as shown below: 
@@ -46,7 +46,7 @@ Go to the project properties panel and enable the new survey to the study group 
 You're mostly done with your first instrument: the Métasanté platform knows that you've created a new survey but still does not know which picture is more appropriate for the given survey. In fact, instruments will be displayed as follow: 
 
 
-Contact the Project Manager and he-she will choose for you and the survey will be finally deployed !
+Contact the Project Manager and he-she will choose for you. Now the survey is finally deployed. 
 
 ## Export data
 
