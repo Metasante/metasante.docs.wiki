@@ -48,8 +48,6 @@ To explore the REDCap field types please visit this link.
 
 If you want fancy field types which are not provided by default, contact the Project manager (who's also the developer) who will develop a new custom field depending on your needs. 
 
-#### Enable survey
-
 ## Study group
 You may want to add new study group (called _Arm_ in REDcap) to the Métasanté project. By far, four study groups exist: 
 
@@ -67,13 +65,14 @@ To create a new study group, follow the following steps:
 Go to the project properties panel and enable the new survey to the study group you want as follow: 
 
 ## Survey deployment
-You're mostly done with your first instrument: the Métasanté platform knows that you've created a new survey but still does not know which picture is more appropriate for the given survey. In fact, instruments will be displayed as follow: 
-
-
-Contact the Project Manager and he-she will choose for you. Now the survey is finally deployed. 
+You're mostly done with your first instrument. You should contact the Project Manager and let him-her know that you're ready to deploy a new survey. The Project manager will then enable your survey, choose an appropriate picture for your survey and finally deploy it to the Métasanté platform. 
 
 ## Export data
+Go to _Rapports et exportations_ (left side of the page, under **Applications** menu). You will be redirected to the [data export page](https://redcap.unisante.ch/redcap_v10.3.3/DataExport/index.php?pid=142). You can both export the whole data or only a given survey/study group. 
 
+
+
+ 
 ## Explore and export data dictionary 
 
 ## REDCap resources
