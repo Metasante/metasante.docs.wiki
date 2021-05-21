@@ -1,28 +1,17 @@
 Welcome to the Métasanté wiki!
 
 # Table of Contents
-1. [Métasanté project](#metasante-project)
-2. [Architecture](#architecture)
-3. [Researcher documentation](#researcher-docs)
-4. [Developer documentation](#developer-docs)
-5. [REDCap full documentation](#redcap-full-documentation)
+1. [Connect to REDCap](#connect-to-redcap)
+2. [Create instrument](#create-instrument)
+3. [Create arm](#create-arm)
+4. [Assign instrument to arm](#assign-instrument-to-arm)
+5. [Export data](#export-data)
+6. [Explore data dictionnary](#explore-data-dictionnary)
 
-
-## Métasanté project
-
-## Architecture
-
-## Researcher docs
-Link to researcher docs
-### Create an instrument
-### Create an arm
-### Assign instrument to arm
-### Export data
-### Explore data dictionnary (codebook
-
-## Developer docs
-Link to developer docs
-
-## REDCap full documentation
-
+## Connect to REDCap
+## Create an instrument
+## Create an arm
+## Assign instrument to arm
+## Export data
+## Explore data dictionnary 
 
