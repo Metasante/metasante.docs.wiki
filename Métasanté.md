@@ -1,5 +1,3 @@
-Welcome to the metasante.docs wiki!
-
 Welcome to the Métasanté wiki!
 
 # Table of Contents
@@ -16,11 +14,6 @@ Welcome to the Métasanté wiki!
 
 ## Researcher docs
 Link to researcher docs
-### Create an instrument
-### Create an arm
-### Assign instrument to arm
-### Export data
-### Explore data dictionnary (codebook
 
 ## Developer docs
 Link to developer docs
