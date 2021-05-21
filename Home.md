@@ -11,7 +11,7 @@
 ## Métasanté project
 
 ## Architecture
-
+![Architecture plateforme](https://github.com/romanoe/metasante.docs/blob/master/redcap_wordpress/Anonymisation_codage.png)
 ## Researcher docs
 Link to researcher docs: https://github.com/romanoe/metasante.docs/wiki/Researcher-documentation
 
