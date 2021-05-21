@@ -9,7 +9,7 @@ Welcome to the Métasanté wiki!
 6. [Explore data dictionnary](#explore-data-dictionnary)
 
 ## Connect to REDCap
-Métasanté projects are hosted by Unisanté at this [link](https://redcap.unisante.ch/). Connect with your email and password that has been set for REDCap. If you don't have a username or password or have forgotten it, please contact the [Project manager](mailto:marco.vieiraruas@epfl.ch).  
+Métasanté projects are hosted by Unisanté at this [link](https://redcap.unisante.ch/). Connect with your email and password that has been set for REDCap. If you don't have a username or password or have forgotten it, please contact the [Project manager](mailto:stephane.joost@epfl.ch).  
  
 ## Create an instrument
 ## Create an arm
