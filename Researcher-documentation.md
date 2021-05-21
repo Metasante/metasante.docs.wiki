@@ -16,7 +16,6 @@ Welcome to the Métasanté wiki!
 
     3.2. [Enable survey for a study group](#enable-survey-for-a-study-group)
 
-
 4. **[Survey deployment](#survey-deployment)**
 5. **[Export data](#export-data)**
 6. **[Explore data dictionary](#explore-and-export-data-dictionnary)**
