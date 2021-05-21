@@ -18,7 +18,7 @@ Welcome to the Métasanté wiki!
 
 4. **[Survey deployment](#survey-deployment)**
 5. **[Export data](#export-data)**
-6. **[Explore data dictionary](#explore-and-export-data-dictionnary)**
+6. **[Explore and export data dictionary](#explore-and-export-data-dictionary)**
 7. **[REDCap resources](#redcap-resources)**
 
 ## Login to REDCap
