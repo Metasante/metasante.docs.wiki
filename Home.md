@@ -19,7 +19,7 @@ Link to researcher docs: https://github.com/romanoe/metasante.docs/wiki/Research
 Link to developer docs: https://github.com/romanoe/metasante.docs/wiki/Developer-documentation
 
 ## REDCap basics
-Link to REDCap docs: https://wiki.uiowa.edu/display/REDCapDocs/REDCap
+Link to REDCap docs: https://wiki.uiowa.edu/display/REDCapDocs/REDCap#REDCap-REDCapDocumentation
 
 
 
