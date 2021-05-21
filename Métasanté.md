@@ -1,21 +1,28 @@
 Welcome to the Métasanté wiki!
 
 # Table of Contents
-1. [Architecture](#architecture)
-2. [Researcher](#researcher)
-2. [Developer](#developer)
-4. [REDCap](#redcap)
-5. [Server](#server)
-6. [Development](#fourth-examplehttpwwwfourthexamplecom)
-7. [Deploy](#deploy)
+1. [Métasanté project](#metasante-project)
+2. [Architecture](#architecture)
+3. [Researcher documentation](#researcher-docs)
+4. [Developer documentation](#developer-docs)
+5. [REDCap full documentation](#redcap-full-documentation)
 
+
+## Métasanté project
 
 ## Architecture
-## Researcher
+
+## Researcher docs
+Link to researcher docs
 ### Create an instrument
 ### Create an arm
 ### Assign instrument to arm
 ### Export data
-### Explore data dictionnary (codebook)
-## Third Example
-## [Fourth Example](http://www.fourthexample.com) 
+### Explore data dictionnary (codebook
+
+## Developer docs
+Link to developer docs
+
+## REDCap full documentation
+
+
