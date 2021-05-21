@@ -39,7 +39,7 @@ Once you have created a new survey, you should add new fields (questions) to thi
 
 ![Add fields ](https://github.com/romanoe/metasante.docs/blob/master/gif/add_fields.gif)
 
-To explore the REDCap field types please visit this link. 
+To explore the REDCap field types please visit this [link](https://education.arcus.chop.edu/redcap-tips-field-types/). 
 
 If you want fancy field types which are not provided by default, contact the Project manager (who's also the developer) who will develop a new custom field depending on your needs. 
 
