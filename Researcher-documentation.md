@@ -54,15 +54,19 @@ Each group has its own surveys, and you can enable any survey to any study group
 
 #### Create a new study group
 To create a new study group, follow the following steps:  
+
+***
+
+> :exclamation: **Note: always name the first event as ``Event 1``, the second ``Event 2`` and so on.** :exclamation:
+
+
+***
+
+
 ![Create study group ](https://github.com/romanoe/metasante.docs/blob/master/gif/create_study_group.gif)
 
 
-***
 
-:exclamation: **Please always name the first event as ``Event 1``, the second ``Event 2`` and so on. :exclamation:
-
-
-***
 
 
 #### Enable survey for a study group
