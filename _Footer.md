@@ -1,1 +1,1 @@
-Métasanté
+© 2021 Métasanté. 
