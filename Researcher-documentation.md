@@ -35,8 +35,9 @@ You are ready to create your first survey. Click on the Designer button (left si
 
 
 #### Add fields (questions)
-Once you have created a new survey, you should add new fields (questions) to this survey. In the example below, we add a text field but you are free to choose between 12 types of fields (checkboxes, descriptive texts, true/false, sliders etc.). 
+Once you have created a new survey, you should add new fields (questions) to this survey. You can choose between 12 types of fields (checkboxes, descriptive texts, true/false, sliders etc.). 
 
+![Add fields ](https://github.com/romanoe/metasante.docs/blob/master/gif/add_fields.gif)
 
 To explore the REDCap field types please visit this link. 
 
