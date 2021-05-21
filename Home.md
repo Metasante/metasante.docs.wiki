@@ -13,10 +13,10 @@
 ## Architecture
 
 ## Researcher docs
-Link to researcher docs
+Link to researcher docs: https://github.com/romanoe/metasante.docs/wiki/Researcher-documentation
 
 ## Developer docs
-Link to developer docs
+Link to developer docs: https://github.com/romanoe/metasante.docs/wiki/Developer-documentation
 
 ## REDCap full documentation
 
