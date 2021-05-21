@@ -6,7 +6,7 @@ Welcome to the Métasanté wiki!
 
     2.1. [Create a new survey](#create-a-new-survey)
 
-    2.2. [Add fields](#add-fields)
+    2.2. [Add fields (questions)](#add-fields)
 
     2.3. [Enable survey](#enable-survey)
 
