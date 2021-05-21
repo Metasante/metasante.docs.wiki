@@ -45,7 +45,7 @@ Most of the frontend can be modified via the WordPress platform. However, **redc
 
 > <sup>1</sup>_Abuse of language. These two technologies can't be defined as _frontend_ and _backend_ since both technologies have their own frontend and backend. For the sake of simplicity, I will call them in this way because the Métasanté platform is where users answer the questions, and the REDcap platform is where the data is stored_
 
-### Github reminders :receipt: 
+### Git reminders 
 All changes need to be versioned and git should do the job but... you need to know git to make it work! 
 Most of the time, the following commands will work<sup>2</sup> :
  
@@ -55,12 +55,12 @@ Most of the time, the following commands will work<sup>2</sup> :
 
 > <sup>2</sup> _If you have only a branch master and you love living on the line_ :skull: 
 
-However, Métasanté have two main branches: 
+However, Métasanté has two main branches: 
 
 * **develop** : the development environment 
 * **master** : the production environment 
 
-Before deploying to production, you should always test your changes on the develop branch and then push them to the master branch. But how to do that? 
+Before deploying to production, you should always test your changes on the **develop** branch and then push them to the **master** branch. But how to do that? 
 
 ### Métasanté
 1. Go to metasante.local 
