@@ -41,9 +41,31 @@ As shown in the [_Architecture_](https://github.com/romanoe/metasante.docs/wiki#
 * WordPress in the frontend<sup>1</sup> (PHP) 
 * REDCap in the backend<sup>1</sup> (PHP)
 
-Most of the frontend can be modified via the WordPress platform. However, **redcap-wordpress** plugin, a custom plugin designed to interface between metasante.ch et redcap.unisante.ch, needs some local development. 
+Most of the frontend can be modified via the WordPress platform. However, **redcap-wordpress** plugin or other REDCap plugins need some local development. 
 
-> <sup>1</sup>_Abuse of language. We cannot really define these two technologies as _frontend_ and _backend_ since both technologies have their own frontend and backend. For the sake of simplicity, I will call them in this way because the Métasanté platform is where users answer the questions, and the REDcap platform is where the data is stored_
+> <sup>1</sup>_Abuse of language. These two technologies can't be defined as _frontend_ and _backend_ since both technologies have their own frontend and backend. For the sake of simplicity, I will call them in this way because the Métasanté platform is where users answer the questions, and the REDcap platform is where the data is stored_
+
+### Github reminders :receipt: 
+All changes need to be versioned and git should do the job but... you need to know git to make it work! 
+Most of the time, the following commands will work<sup>2</sup> :
+ 
+* `git add .`
+* `git commit -m 'message'`
+* `git push origin master` 
+
+> <sup>2</sup> _If you have only a branch master and you love living on the line_ :skull: 
+
+However, Métasanté have many branches to differentiate the development environment (develop branch) and the production environment (master branch). Before deploying to production, you should always test your changes on the develop branch and then push them to the master branch. 
+
+### Métasanté
+1. Go to metasante.local 
+`cd /var/www/metasante.local`
+2. Open the folder with Atom (or other code editors) `atom .`
+
+### REDCap
+1. Go to redcap.local 
+`cd /var/www/redcap.local`
+2. Open the folder with Atom (or other code editors) `atom .`
 
 ## Server
 #### Infomaniak
@@ -68,8 +90,8 @@ First of all, enable the new survey and change the following instrument properti
 ### Upload survey picture
 Choose the survey picture and name it as the survey name. For example:
 
-      * Mon sommeil: mon_sommeil.jpg
-      * Ma santé : ma_sant.jpg
+* Mon sommeil: mon_sommeil.jpg
+* Ma santé : ma_sant.jpg
 
 Upload the picture to `/var/www/metasante.local/web/app/plugins/redcap-wordpress/assets/img`
 
@@ -93,11 +115,12 @@ The new survey with the new image should now appear !
 ### API playground
 
 ## Redcap-wordpress plugin
+A PHP plugin to interface between REDCap (redcap.unisante.ch) and Métasanté (metasante.ch).  
 
 ## Shazam
 
 ## External modules
  
 ### redcap-geocoding
- 
+
 ### save-and-return-later-without-return-code
