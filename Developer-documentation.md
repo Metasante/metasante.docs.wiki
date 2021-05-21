@@ -55,7 +55,12 @@ Most of the time, the following commands will work<sup>2</sup> :
 
 > <sup>2</sup> _If you have only a branch master and you love living on the line_ :skull: 
 
-However, Métasanté have many branches to differentiate the development environment (develop branch) and the production environment (master branch). Before deploying to production, you should always test your changes on the develop branch and then push them to the master branch. 
+However, Métasanté have two main branches: 
+
+* **develop** : the development environment 
+* **master** : the production environment 
+
+Before deploying to production, you should always test your changes on the develop branch and then push them to the master branch. But how to do that? 
 
 ### Métasanté
 1. Go to metasante.local 
