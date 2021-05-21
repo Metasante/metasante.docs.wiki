@@ -18,7 +18,7 @@ Welcome to the Métasanté wiki!
 
 4. **[Survey deployment](#survey-deployment)**
 5. **[Export data](#export-data)**
-6. **[Explore and export data dictionary](#explore-and-export-data-dictionary)**
+6. **[Explore and export data codebook](#explore-and-export-data-codebook)**
 7. **[REDCap resources](#redcap-resources)**
 
 ## Login to REDCap
@@ -37,12 +37,6 @@ You are ready to create your first survey. Click on the Designer button (left si
 #### Add fields (questions)
 Once you have created a new survey, you should add new fields (questions) to this survey. In the example below, we add a text field but you are free to choose between 12 types of fields (checkboxes, descriptive texts, true/false, sliders etc.). 
 
-***
-
-:exclamation: **Please always name the fields following this rule : <span style="color:red">surveyname</span>_<span style="color:green">fieldname</span>** :exclamation:
-
-
-***
 
 To explore the REDCap field types please visit this link. 
 
@@ -60,9 +54,20 @@ Each group has its own surveys, and you can enable any survey to any study group
 
 #### Create a new study group
 To create a new study group, follow the following steps:  
+![Create study group ](https://github.com/romanoe/metasante.docs/blob/master/gif/create_study_group.gif)
+
+
+***
+
+:exclamation: **Please always name the first event as ``Event 1``, the second ``Event 2`` and so on. :exclamation:
+
+
+***
+
 
 #### Enable survey for a study group
 Go to the project properties panel and enable the new survey to the study group you want as follow: 
+![Enable survey for a study group](https://github.com/romanoe/metasante.docs/blob/master/gif/assign_instrument.gif)
 
 ## Survey deployment
 You're mostly done with your first instrument. You should contact the Project Manager and let him-her know that you're ready to deploy a new survey. The Project manager will then enable your survey, choose an appropriate picture for your survey and finally deploy it to the Métasanté platform. 
@@ -70,12 +75,18 @@ You're mostly done with your first instrument. You should contact the Project Ma
 ## Export data
 Go to _Rapports et exportations_ (left side of the page, under **Applications** menu). You will be redirected to the [data export page](https://redcap.unisante.ch/redcap_v10.3.3/DataExport/index.php?pid=142). You can both export the whole data or only a given survey/study group. 
 
-
+![Export data ](https://github.com/romanoe/metasante.docs/blob/master/gif/export_data.gif)
 
  
-## Explore and export data dictionary 
+## Explore and export data codebook 
+![Data codebook ](https://github.com/romanoe/metasante.docs/blob/master/gif/data_codebook.gif)
 
 ## REDCap resources
-* Create a new survey
+
+* [Training videos](https://redcap.unisante.ch/index.php?action=training)
+* [Help & FAQ](https://redcap.unisante.ch/index.php?action=help)
+
+
+
 
 
