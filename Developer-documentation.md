@@ -107,7 +107,7 @@ Métasanté platform is hosted in a managed Infomaniak server where you can mana
 * Link: [manager.infomaniak.com](https://manager.infomaniak.com)
 
 #### SSH connection
-You will need to access the server in order to be able to commit changes to the redcap-WordPress plugin and other custom PHP changes. In order to connect to the server, do the following: 
+You will need to access the server to be able to commit changes to the redcap-WordPress plugin and other custom PHP changes. To connect to the server, do the following: 
 
 #### Access WordPress database
 WordPress has its own database and can be accessed as follow: 
@@ -149,11 +149,38 @@ As shown in [Reseacher documentation](https://github.com/romanoe/metasante.docs/
 * Yverdon-les-Bains
 * Effets du bruit
 
-Each group has its own surveys, and you can enable any survey to any study group you want. For further information about the creation of new study group in REDCap, please refer to the [Study group](https://github.com/romanoe/metasante.docs/wiki/Researcher-documentation#study-group) chapter in the Researcher documentation. 
+Each group has its own surveys, and you can enable any survey to any study group you want. For further information about the creation of a new study group in REDCap, please refer to the [Study group](https://github.com/romanoe/metasante.docs/wiki/Researcher-documentation#study-group) chapter in the Researcher documentation. 
 
-In order to allow users to choose the study 
+To allow users to choose the study, connect to the Métasanté platform and do the following: 
 
- 
+You will need to apply changes also to the **redcap-wordpress-plugin** by adding a case in the [*getArm()*](https://github.com/romanoe/metasante.local/blob/bbe5c11b412d7b2dea30c35108342c1856ef6659/web/app/plugins/redcap-wordpress/includes/redcap_api.php#L548) function.  
+
+For example, if you added a Test1 group, you will need to add the following line in the switch of the function: 
+
+```php
+
+...
+       switch ($etude) {
+
+            case 'Tests Métasanté':
+                    $arm = '1';
+                    break;
+            case 'Plaines-du-Loup':
+                    $arm = '2';
+                    break;
+            case 'Effets du bruit':
+                    $arm = '3';
+                    break;
+            case 'Yverdon-les-Bains':
+                    $arm = '4';
+                    break;
+            case 'Test1':
+                    $arm = '5'
+                    break; 
+    }
+...
+
+```
 
 ## REDCap API
 ### API token
