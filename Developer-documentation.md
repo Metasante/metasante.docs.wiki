@@ -109,9 +109,13 @@ Métasanté platform is hosted in a managed Infomaniak server where you can mana
 #### SSH connection
 You will need to access the server to be able to commit changes to the redcap-WordPress plugin and other custom PHP changes. To connect to the server, do the following: 
 
+:exclamation: 
+
+
 #### Access WordPress database
 WordPress has its own database and can be accessed as follow: 
 
+:exclamation: 
 
 
 You can access the local database with the following commands: 
@@ -130,6 +134,8 @@ A researcher should have contacted you for deploying a new survey.
 ### Enable survey
 
 First of all, enable the new survey and change the following instrument properties: 
+
+:exclamation: 
 
 
 ### Upload survey picture
@@ -166,6 +172,8 @@ Each group has its own surveys, and you can enable any survey to any study group
 
 To allow users to choose the study, connect to the Métasanté platform and do the following: 
 
+:exclamation: 
+
 You will need to apply changes also to the **redcap-wordpress-plugin** by adding a case in the [*getArm()*](https://github.com/romanoe/metasante.local/blob/bbe5c11b412d7b2dea30c35108342c1856ef6659/web/app/plugins/redcap-wordpress/includes/redcap_api.php#L548) function.  
 
 For example, if you added a Test1 group, you will need to add the following line to the switch of the [*getArm()*](https://github.com/romanoe/metasante.local/blob/bbe5c11b412d7b2dea30c35108342c1856ef6659/web/app/plugins/redcap-wordpress/includes/redcap_api.php#L548) function: 
@@ -192,6 +200,10 @@ For example, if you added a Test1 group, you will need to add the following line
                     break; 
     }
 ...
+
+Furthermore, you need to add the study group to dropdown menu in the registration form of Métasanté platform as follow: 
+
+:exclamation: 
 
 ```
 ## REDCap API
