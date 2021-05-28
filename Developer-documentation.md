@@ -65,7 +65,7 @@ However, Métasanté has two main branches:
 Before deploying to production, you should always test your changes on the **develop** branch and then push them to the **master** branch. But how to do that? 
 
 * Go to **develop** branch `git checkout develop`
-* Do your changes`git commit -m 'message'`
+* Do your changes
 * Stage and commit your changes
 
      1. Stage the file you changed:  `git add path/to/file/changed` <sup>3</sup>
@@ -80,7 +80,7 @@ Before deploying to production, you should always test your changes on the **dev
 
 Now your local branch **master** is up to date and it's time to push in production. To do so: 
 
-* `git add .`
+* `git add path/to/file/changed`
 * `git commit -m 'message'`
 * `git push origin master` 
 
@@ -111,6 +111,12 @@ You will need to access the server to be able to commit changes to the redcap-Wo
 
 #### Access WordPress database
 WordPress has its own database and can be accessed as follow: 
+
+You can access the local database with the following commands: 
+
+`mysql -u root -p` 
+
+and enter the password. 
 
 ## Survey deployment
 A researcher should have contacted you for deploying a new survey. 
