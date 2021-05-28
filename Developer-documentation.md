@@ -112,11 +112,18 @@ You will need to access the server to be able to commit changes to the redcap-Wo
 #### Access WordPress database
 WordPress has its own database and can be accessed as follow: 
 
+
+
 You can access the local database with the following commands: 
 
 `mysql -u root -p` 
 
 and enter the password. 
+
+Useful commands: 
+* `show databases;`
+* `use metasante_wp;`
+* `show tables; `
 
 ## Survey deployment
 A researcher should have contacted you for deploying a new survey. 
