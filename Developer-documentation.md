@@ -243,7 +243,9 @@ The tree structure of the plugin is the following:
 ``` 
 
 ## Plugins
+
 ##Other Wordpress plugins
+
 redcap-wordpress-plugin aside, other Wordpress plugins are installed : 
 
 * Ultimate member
