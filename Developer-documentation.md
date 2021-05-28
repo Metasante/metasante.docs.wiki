@@ -62,6 +62,31 @@ However, Métasanté has two main branches:
 
 Before deploying to production, you should always test your changes on the **develop** branch and then push them to the **master** branch. But how to do that? 
 
+* Go to **develop** branch `git checkout develop`
+* Do your changes`git commit -m 'message'`
+* Stage and commit your changes
+
+     1. Stage the file you changed:  `git add path/to/file/changed` <sup>3</sup>
+ 
+     2. Commit your changes `git commit -m 'message'`
+
+     3. Push your changes on branch **develop**: `git push origin develop`
+
+* Go to **master** branch `git checkout master`
+
+* Pull **develop** changes `git pull origin develop`
+
+Now your local branch **master** is up to date and it's time to push in production. To do so: 
+
+* `git add .`
+* `git commit -m 'message'`
+* `git push origin master` 
+
+Connect to the server as shown in [Server](#server) chapter. 
+
+* Go to *metasante* folder `cd metasante`
+* Pull changes `git pull origin master`
+
 ### Métasanté
 1. Go to metasante.local 
 `cd /var/www/metasante.local`
