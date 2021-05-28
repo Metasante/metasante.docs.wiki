@@ -257,17 +257,19 @@ The tree structure of the plugin is the following:
 
 ## Plugins
 
-##Other Wordpress plugins
+## Other Wordpress plugins
 
 redcap-wordpress-plugin aside, other Wordpress plugins are installed : 
 
-* Ultimate member
-* All In One WP security
-* Autoptimize
-* Cool timeline
-* WP mail SMTP
+* **Ultimate member** : user management plugin, subscription and connection forms
+* **All In One WP security** : security plugin which allows to filter ip-addresses and prevents from hacker attacks
+* **Autoptimize** :  optimize mages for faster rendering
+* **Cool timeline** : Timelines in media page
+* **WP mail SMTP** : allows to send e-mails from Infomaniak server
 
 ## Installing new Wordpress plugins
+* composer require 
+* composer update
 
 ## External modules
  
