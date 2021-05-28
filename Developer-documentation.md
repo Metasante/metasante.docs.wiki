@@ -187,9 +187,72 @@ The REDCap API allows accessing surveys' data and metadata and it's the core sof
 For further info: [https://education.arcus.chop.edu/redcap-api/](https://education.arcus.chop.edu/redcap-api/)
 
 ## Redcap-wordpress plugin
-A PHP plugin to interface between REDCap (redcap.unisante.ch) and Métasanté (metasante.ch).  
+A PHP plugin to interface between REDCap (redcap.unisante.ch) and Métasanté (metasante.ch). You can find the local plugin in /var/www/metasante.local/web/app/plugins/redcap-wordpress and in [metasante.local](https://github.com/romanoe/metasante.local/tree/master/web/app/plugins/redcap-wordpress).
 
-## Shazam
+The tree structure of the plugin is the following: 
+
+```
+├── assets  
+│   ├── bootstrap-3.3.7-dist //BOOTSTRAP LIBRARY 
+│   │   ├── css
+│   │   │   ├── bootstrap.css
+│   │   │   ├── bootstrap.css.map
+│   │   │   ├── bootstrap.min.css
+│   │   │   ├── bootstrap.min.css.map
+│   │   │   ├── bootstrap-theme.css
+│   │   │   ├── bootstrap-theme.css.map
+│   │   │   ├── bootstrap-theme.min.css
+│   │   │   └── bootstrap-theme.min.css.map
+│   │   ├── fonts
+│   │   │   ├── glyphicons-halflings-regular.eot
+│   │   │   ├── glyphicons-halflings-regular.svg
+│   │   │   ├── glyphicons-halflings-regular.ttf
+│   │   │   ├── glyphicons-halflings-regular.woff
+│   │   │   └── glyphicons-halflings-regular.woff2
+│   │   └── js
+│   │       ├── bootstrap.js
+│   │       ├── bootstrap.min.js
+│   │       └── npm.js
+│   ├── css // STYLES APPLIED TO THE PLUGIN
+│   │   ├── card_instrument.scss
+│   │   ├── iframe.css
+│   │   ├── instruments.css
+│   │   └── terms_of_service.css
+│   ├── HTML // NOT USED IN THE PLUGIN BUT USEFUL TO MAKE NEW HTML
+│   │   ├── carte.html
+│   │   ├── terms_of_service_boostrap.html
+│   │   ├── terms_of_service.html
+│   │   └── terms_of_service_rounded.html
+│   ├── img // FOLDER CONTAINING THE SURVEY IMAGES
+│   │   ├── loader.gif
+│   │   ├── ma_taille_et_mon_poids.jpg
+│   │   ├── mes_donnes_personnelles.jpg
+│   │   ├── mon_activit_physique.jpg
+│   │   ├── mon_activit_principale.jpg
+│   │   ├── mon_adresse.jpg
+│   │   ├── mon_quartier.jpg
+│   │   ├── mon_sommeil.jpg
+│   │   └── sant_perue.jpg
+│   └── js // FOLDER WHERE YOU STORE THE JAVASCRIPT FILES
+├── includes // FOLDER CONTAINING THE PHP CODE TO SHOW SURVEY CARDS IN THE Questionnaire PAGE AND MAKE REST-API CALLS
+│   ├── instruments.php //Questionnaire page
+│   ├── redcap_api.php //REST-API
+│   └── update_delete_user.php // UPDATE-DELETE USER INFO
+├── redcap-wordpress.php // MAIN CODE WHICH IMPORT ALL includes/file.php
+└── uninstall.php //FILE WHICH ALLOWS TO UNINSTALL THE PLUGIN FROM THE WORDPRESS PLATFORM
+``` 
+
+## Plugins
+##Other Wordpress plugins
+redcap-wordpress-plugin aside, other Wordpress plugins are installed : 
+
+* Ultimate member
+* All In One WP security
+* Autoptimize
+* Cool timeline
+* WP mail SMTP
+
+## Installing new Wordpress plugins
 
 ## External modules
  
