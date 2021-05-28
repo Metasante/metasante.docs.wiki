@@ -18,21 +18,23 @@ Welcome to the Métasanté wiki!
 
    2.2 [Upload survey picture](#upload-survey-picture)
 
-3. [REDCap API](#redcap-api)
+3. [New study group](#new-study-group)
 
-   3.1 [API token](#api-token)
+4. [REDCap API](#redcap-api)
 
-   3.2 [API playground](#api-playground)
+   4.1 [API token](#api-token)
+
+   4.2 [API playground](#api-playground)
  
-4. [redcap-wordpress plugin](#redcap-wordpress-plugin)
+5. [redcap-wordpress plugin](#redcap-wordpress-plugin)
 
-5. [Shazam](#shazam)
+6. [Shazam](#shazam)
 
-6. [External modules](#external-modules)
+7. [External modules](#external-modules)
    
-   6.1 [redcap-geocoding](#redcap-geocoding)
+   7.1 [redcap-geocoding](#redcap-geocoding)
  
-   6.2 [save-and-return-later-without-return-code](#save-and-return-later-without-return-code)
+   7.2 [save-and-return-later-without-return-code](#save-and-return-later-without-return-code)
 
 ## Development environment
  
@@ -139,9 +141,22 @@ Upload the picture to `/var/www/metasante.local/web/app/plugins/redcap-wordpress
 
 The new survey with the new image should now appear !
 
+## New study group
+As shown in [Reseacher documentation](https://github.com/romanoe/metasante.docs/wiki/Researcher-documentation#study-group), you may want to add new study groups (called Arms in REDcap) to the Métasanté project. By far, four study groups exist:
+
+* Tests Métasanté
+* Plaines-de-Loups
+* Yverdon-les-Bains
+* Effets du bruit
+
+Each group has its own surveys, and you can enable any survey to any study group you want. For further information about the creation of new study group in REDCap, please refer to the [Study group](https://github.com/romanoe/metasante.docs/wiki/Researcher-documentation#study-group) chapter in the Researcher documentation. 
+
+In order to allow users to choose the study 
+
+ 
+
 ## REDCap API
 ### API token
-
 ### API playground
 
 ## Redcap-wordpress plugin
