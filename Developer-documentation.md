@@ -82,7 +82,7 @@ Now your local branch **master** is up to date and it's time to push in producti
 * `git commit -m 'message'`
 * `git push origin master` 
 
-Connect to the server as shown in [Server](#server) chapter. 
+Connect to the server via SSH as shown in [Server](#ssh-connection) chapter. 
 
 * Go to *metasante* folder `cd metasante`
 * Pull changes `git pull origin master`
