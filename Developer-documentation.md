@@ -155,7 +155,7 @@ To allow users to choose the study, connect to the Métasanté platform and do t
 
 You will need to apply changes also to the **redcap-wordpress-plugin** by adding a case in the [*getArm()*](https://github.com/romanoe/metasante.local/blob/bbe5c11b412d7b2dea30c35108342c1856ef6659/web/app/plugins/redcap-wordpress/includes/redcap_api.php#L548) function.  
 
-For example, if you added a Test1 group, you will need to add the following line in the switch of the function: 
+For example, if you added a Test1 group, you will need to add the following line to the switch of the [*getArm()*](https://github.com/romanoe/metasante.local/blob/bbe5c11b412d7b2dea30c35108342c1856ef6659/web/app/plugins/redcap-wordpress/includes/redcap_api.php#L548) function: 
 
 ```php
 
@@ -181,10 +181,10 @@ For example, if you added a Test1 group, you will need to add the following line
 ...
 
 ```
-
 ## REDCap API
-### API token
-### API playground
+The REDCap API allows accessing surveys' data and metadata and it's the core software intermediary which allows Métasanté platform and REDCap to talk to each other. The *redcap-wordpress-plugin* has been developed to basically make REST calls to the REDCap project from a Wordpress website. 
+
+For further info: [https://education.arcus.chop.edu/redcap-api/](https://education.arcus.chop.edu/redcap-api/)
 
 ## Redcap-wordpress plugin
 A PHP plugin to interface between REDCap (redcap.unisante.ch) and Métasanté (metasante.ch).  
