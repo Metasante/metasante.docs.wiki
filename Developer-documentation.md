@@ -175,7 +175,7 @@ For example, if you added a Test1 group, you will need to add the following line
                     $arm = '4';
                     break;
             case 'Test1':
-                    $arm = '5'
+                    $arm = '5';
                     break; 
     }
 ...
