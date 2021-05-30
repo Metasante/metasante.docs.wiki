@@ -111,13 +111,13 @@ Métasanté platform is hosted in a managed Infomaniak server where you can mana
 #### SSH connection
 You will need to access the server to be able to commit changes to the redcap-WordPress plugin and other custom PHP changes. To connect to the server, do the following: 
 
-:exclamation: 
+![SSH connection](https://github.com/Metasante/metasante.docs/blob/master/gif/ssh_connection.gif) 
 
 
 #### Access WordPress database
 WordPress has its own database and can be accessed as follow: 
 
-:exclamation: 
+![Access db - Infomaniak](https://github.com/Metasante/metasante.docs/blob/master/gif/access-wp-database.gif)
 
 
 You can access the local database with the following commands: 
@@ -137,7 +137,7 @@ A researcher should have contacted you for deploying a new survey.
 
 First of all, enable the new survey and change the following instrument properties: 
 
-:exclamation: 
+![Instrument properties](https://github.com/Metasante/metasante.docs/blob/master/gif/instrument_properties.gif)
 
 
 ### Upload survey picture
@@ -172,9 +172,9 @@ As shown in [Reseacher documentation](https://github.com/romanoe/metasante.docs/
 
 Each group has its own surveys, and you can enable any survey to any study group you want. For further information about the creation of a new study group in REDCap, please refer to the [Study group](https://github.com/romanoe/metasante.docs/wiki/Researcher-documentation#study-group) chapter in the Researcher documentation. 
 
-To allow users to choose the study, connect to the Métasanté platform and do the following: 
+To allow users to choose the study, you need to add the study group to the dropdown menu in the registration form of Métasanté platform as follow: 
 
-:exclamation: 
+![New study group](https://github.com/Metasante/metasante.docs/blob/master/gif/new_study_group.gif)
 
 You will need to apply changes also to the **redcap-wordpress-plugin** by adding a case in the [*getArm()*](https://github.com/romanoe/metasante.local/blob/bbe5c11b412d7b2dea30c35108342c1856ef6659/web/app/plugins/redcap-wordpress/includes/redcap_api.php#L548) function.  
 
@@ -202,10 +202,6 @@ For example, if you added a Test1 group, you will need to add the following line
                     break; 
     }
 ...
-
-Furthermore, you need to add the study group to dropdown menu in the registration form of Métasanté platform as follow: 
-
-:exclamation: 
 
 ```
 ## REDCap API
