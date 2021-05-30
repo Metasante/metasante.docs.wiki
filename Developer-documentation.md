@@ -277,9 +277,9 @@ redcap-wordpress-plugin aside, other Wordpress plugins are installed :
 * **Cool timeline** : Timelines in media page
 * **WP mail SMTP** : allows to send e-mails from Infomaniak server
 
-## Installing new Wordpress plugins
-* composer require 
-* composer update
+## Installing new WordPress plugins
+For security reasons and compatibility, you will need to update WordPress and all plugins regularly. Métasanté WordPress infrastructure is based on [Bedrock](https://roots.io/bedrock/), a WordPress boilerplate with modern development tools, easier configuration, and an improved folder structure. To manage your WordPress install and plugins, Bedrock uses Composer, a PHP dependency manager which makes development more reliable and helps maintain a better Git repository.
+
 
 ## External modules
  
