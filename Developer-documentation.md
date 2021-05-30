@@ -178,7 +178,7 @@ To allow users to choose the study, connect to the Métasanté platform and do t
 
 You will need to apply changes also to the **redcap-wordpress-plugin** by adding a case in the [*getArm()*](https://github.com/romanoe/metasante.local/blob/bbe5c11b412d7b2dea30c35108342c1856ef6659/web/app/plugins/redcap-wordpress/includes/redcap_api.php#L548) function.  
 
-For example, if you added a Test1 group, you will need to add the following line to the switch of the [*getArm()*](https://github.com/romanoe/metasante.local/blob/bbe5c11b412d7b2dea30c35108342c1856ef6659/web/app/plugins/redcap-wordpress/includes/redcap_api.php#L548) function: 
+For example, if you added a Test1 group, you will need to add the following line to the switch of the [*getArm()*](https://github.com/romanoe/metasante.local/blob/bbe5c11b412d7b2dea30c35108342c1856ef6659/web/app/plugins/redcap-wordpress/includes/redcap_api.php#L548) function with the corresponding number that has been previously set in REDCap: 
 
 ```php
 
