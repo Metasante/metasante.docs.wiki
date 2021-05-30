@@ -62,6 +62,8 @@ However, Métasanté has two main branches:
 * **develop** : the development environment 
 * **master** : the production environment 
 
+> To see local branches, run this command: `git branch` 
+
 Before deploying to production, you should always test your changes on the **develop** branch and then push them to the **master** branch. But how to do that? 
 
 * Go to **develop** branch `git checkout develop`
