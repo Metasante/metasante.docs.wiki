@@ -130,6 +130,8 @@ Useful commands:
 * `use metasante_wp;`
 * `show tables; `
 
+Mysql documentation : [https://dev.mysql.com/doc/](https://dev.mysql.com/doc/) 
+
 ## Survey deployment
 A researcher should have contacted you for deploying a new survey. 
 ### Enable survey
@@ -304,4 +306,4 @@ You can also develop or install custom modules for the REDCap project. REDCap pr
 The redcap-geocoding module has been developed for the Métasanté project with the aim of geocoding users' addresses on the fly. The source code can be found at this [link](https://github.com/Metasante/redcap_geocoding_v1.0.0). 
 
 ### save-and-return-later-without-return-code
-The save-and-return-later-without-return-code module has been developed with the aim of allowing to save and return later without return code and with a custom message. The source code can be found at this [link](https://github.com/Metasante/save_and_return_later_v1.0.0). 
+The save-and-return-later-without-return-code module has been developed with the aim of allowing the user to save and return later during the survey without return code. The source code can be found at this [link](https://github.com/Metasante/save_and_return_later_v1.0.0). 
