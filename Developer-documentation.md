@@ -307,3 +307,18 @@ The redcap-geocoding module has been developed for the Métasanté project with 
 
 ### save-and-return-later-without-return-code
 The save-and-return-later-without-return-code module has been developed with the aim of allowing the user to save and return later during the survey without return code. The source code can be found at this [link](https://github.com/Metasante/save_and_return_later_v1.0.0). 
+
+## Unblock IP addresses
+If a user forgets three times his/her password, Métasanté blocks automatically his/her IP address. To unblock the ip address, connect to the mysql database and delete the ip address from the *vhsmx_aiowps_login_lockdown* table as follow : 
+
+```sql
+## Query the vhsmx_aiowps_login_lockdown table and write down the id you want to unblock
+select * from vhsmx_aiowps_login_lockdown; 
+
+## Delete the line where id = #id_locked
+delete from vhsmx_aiowps_login_lockdown where id = #id_locked;
+```
+
+
+
+
