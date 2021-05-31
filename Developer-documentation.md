@@ -70,7 +70,7 @@ Before deploying to production, you should always test your changes on the **dev
 * Do your changes
 * Stage and commit your changes
 
-     1. Stage the file you changed:  `git add path/to/file/changed` <sup>3</sup>
+     1. Stage your changes:  `git add .` <sup>3</sup>
  
      2. Commit your changes `git commit -m 'message'`
 
@@ -82,8 +82,6 @@ Before deploying to production, you should always test your changes on the **dev
 
 Now your local branch **master** is up to date and it's time to push in production. To do so: 
 
-* `git add path/to/file/changed`
-* `git commit -m 'message'`
 * `git push origin master` 
 
 Connect to the server via SSH as shown in [Server](#ssh-connection) chapter. 
@@ -280,6 +278,20 @@ redcap-wordpress-plugin aside, other Wordpress plugins are installed :
 ## Installing new WordPress plugins
 For security reasons and compatibility, you will need to update WordPress and all plugins regularly. Métasanté WordPress infrastructure is based on [Bedrock](https://roots.io/bedrock/), a WordPress boilerplate with modern development tools, easier configuration, and an improved folder structure. To manage your WordPress install and plugins, Bedrock uses Composer, a PHP dependency manager which makes development more reliable and helps maintain a better Git repository.
 
+To upgrade, downgrade and install new plugins or Wordpress you will have to use *composer*. The composer.json file describes the dependencies of your project. Most of upgrade and downgrade commands depend on this file. 
+
+#### Install new plugin
+* Go into **develop** branch `git checkout develop`
+* Find your plugin at [https://wpackagist.org/](https://wpackagist.org/)
+* composer require "wpackagist-plugin/confirm-cookies-info":"^0.1.3"
+
+The plugin is now ready to be installed in the [Wordpress plugins panel](https://metasante.ch/wp/wp-admin/plugins.php). 
+
+#### Upgrade Wordpress and plugins
+* Go into **develop** branch `git checkout develop`
+* Add this command `composer update`
+
+The last command upgrades all installed plugins to their last available version.  
 
 ## External modules
  
