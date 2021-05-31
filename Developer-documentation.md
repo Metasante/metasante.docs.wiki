@@ -3,7 +3,11 @@ Welcome to the Métasanté wiki!
 # Table of Contents
 1. [Development environment](#development-environment)
 
-   1.1 [Git reminders](#git-reminders)
+   1.1 [Architecture](#architecture)
+
+   1.2 [Git reminders](#git-reminders)
+
+   1.3 [Deployment](#deployment)
 
 2. [Server](#server)
 
@@ -46,7 +50,9 @@ Welcome to the Métasanté wiki!
 9. [Unlock IP address](#unlock-ip-address)
 
 ## Development environment
- 
+
+### Architecture 
+
 As shown in the [_Architecture_](https://github.com/romanoe/metasante.docs/wiki#architecture) paragraph, Métasanté platform is composed by 
 
 * WordPress in the frontend<sup>1</sup> (PHP) 
@@ -55,6 +61,8 @@ As shown in the [_Architecture_](https://github.com/romanoe/metasante.docs/wiki#
 Most of the frontend can be modified via the WordPress platform. However, **redcap-wordpress** plugin or other REDCap plugins need some local development. 
 
 > <sup>1</sup>_Abuse of language. These two technologies can't be defined as _frontend_ and _backend_ since both technologies have their own frontend and backend. For the sake of simplicity, I will call them in this way because the Métasanté platform is where users answer the questions, and the REDcap platform is where the data is stored_
+
+Métasanté WordPress infrastructure is based on [Bedrock](https://roots.io/bedrock/), a WordPress boilerplate with modern development tools, easier configuration, and an improved folder structure which helps maintain a better Git repository. In fact, Métasanté changes are all tracked with Git!
 
 ### Git reminders 
 All changes need to be versioned and git should do the job but... you need to know git to make it work! 
@@ -75,7 +83,7 @@ However, Métasanté has two main branches:
 
 Before deploying to production, you should always test your changes on the **develop** branch and then push them to the **master** branch. But how to do that? 
 
-#### Deploy your changes
+### Deployment 
 * Go to **develop** branch `git checkout develop`
 * Do your changes
 * Stage and commit your changes
