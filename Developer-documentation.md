@@ -3,38 +3,47 @@ Welcome to the Métasanté wiki!
 # Table of Contents
 1. [Development environment](#development-environment)
 
-1. [Server](#server)
+   1.1 [Git reminders](#git-reminders)
 
-   1.1 [Infomaniak](#infomaniak)
+2. [Server](#server)
+
+   2.1 [Infomaniak](#infomaniak)
   
-   1.2 [SSH connection](#ssh-connection)
+   2.2 [SSH connection](#ssh-connection)
 
-   1.3 [Access Wordpress database](#access-wordpress-database)
+   2.3 [Access Wordpress database](#access-wordpress-database)
 
 
-2. [Survey deployment](#survey-deployment)
+3. [Survey deployment](#survey-deployment)
 
    2.1 [Enable survey](#enable-survey)
 
    2.2 [Upload survey picture](#upload-survey-picture)
 
-3. [New study group](#new-study-group)
+4. [New study group](#new-study-group)
 
-4. [REDCap API](#redcap-api)
-
-   4.1 [API token](#api-token)
-
-   4.2 [API playground](#api-playground)
+5. [REDCap API](#redcap-api)
  
-5. [redcap-wordpress plugin](#redcap-wordpress-plugin)
+6. [redcap-wordpress plugin](#redcap-wordpress-plugin)
 
-6. [Shazam](#shazam)
+7. [Wordpress plugins](#wordpress-plugins)
 
-7. [External modules](#external-modules)
+    7.1 [Installed Wordpress plugins](#installed-wordpress-plugins)
+    
+    7.2 [Upgrade Wordpress plugins](#upgrade-wordpress-and-plugins)
+    
+    7.3 [Install plugin](#install-plugin)
+    
+    7.4 [Uninstall plugin](#uninstall-plugin)
+    
+
+8. [External modules](#external-modules)
    
-   7.1 [redcap-geocoding](#redcap-geocoding)
+   8.1 [redcap-geocoding](#redcap-geocoding)
  
-   7.2 [save-and-return-later-without-return-code](#save-and-return-later-without-return-code)
+   8.2 [save-and-return-later-without-return-code](#save-and-return-later-without-return-code)
+   
+9. [Unlock IP address](#unlock-ip-address)
 
 ## Development environment
  
@@ -217,58 +226,58 @@ The tree structure of the plugin is the following:
 
 ```
 ├── assets  
-│   ├── bootstrap-3.3.7-dist //BOOTSTRAP LIBRARY 
-│   │   ├── css
-│   │   │   ├── bootstrap.css
-│   │   │   ├── bootstrap.css.map
-│   │   │   ├── bootstrap.min.css
-│   │   │   ├── bootstrap.min.css.map
-│   │   │   ├── bootstrap-theme.css
-│   │   │   ├── bootstrap-theme.css.map
-│   │   │   ├── bootstrap-theme.min.css
-│   │   │   └── bootstrap-theme.min.css.map
-│   │   ├── fonts
-│   │   │   ├── glyphicons-halflings-regular.eot
-│   │   │   ├── glyphicons-halflings-regular.svg
-│   │   │   ├── glyphicons-halflings-regular.ttf
-│   │   │   ├── glyphicons-halflings-regular.woff
-│   │   │   └── glyphicons-halflings-regular.woff2
-│   │   └── js
-│   │       ├── bootstrap.js
-│   │       ├── bootstrap.min.js
-│   │       └── npm.js
-│   ├── css // STYLES APPLIED TO THE PLUGIN
-│   │   ├── card_instrument.scss
-│   │   ├── iframe.css
-│   │   ├── instruments.css
-│   │   └── terms_of_service.css
-│   ├── HTML // NOT USED IN THE PLUGIN BUT USEFUL TO MAKE NEW HTML
-│   │   ├── carte.html
-│   │   ├── terms_of_service_boostrap.html
-│   │   ├── terms_of_service.html
-│   │   └── terms_of_service_rounded.html
-│   ├── img // FOLDER CONTAINING THE SURVEY IMAGES
-│   │   ├── loader.gif
-│   │   ├── ma_taille_et_mon_poids.jpg
-│   │   ├── mes_donnes_personnelles.jpg
-│   │   ├── mon_activit_physique.jpg
-│   │   ├── mon_activit_principale.jpg
-│   │   ├── mon_adresse.jpg
-│   │   ├── mon_quartier.jpg
-│   │   ├── mon_sommeil.jpg
-│   │   └── sant_perue.jpg
-│   └── js // FOLDER WHERE YOU STORE THE JAVASCRIPT FILES
+│   ├── bootstrap-3.3.7-dist //BOOTSTRAP LIBRARY 
+│   │   ├── css
+│   │   │   ├── bootstrap.css
+│   │   │   ├── bootstrap.css.map
+│   │   │   ├── bootstrap.min.css
+│   │   │   ├── bootstrap.min.css.map
+│   │   │   ├── bootstrap-theme.css
+│   │   │   ├── bootstrap-theme.css.map
+│   │   │   ├── bootstrap-theme.min.css
+│   │   │   └── bootstrap-theme.min.css.map
+│   │   ├── fonts
+│   │   │   ├── glyphicons-halflings-regular.eot
+│   │   │   ├── glyphicons-halflings-regular.svg
+│   │   │   ├── glyphicons-halflings-regular.ttf
+│   │   │   ├── glyphicons-halflings-regular.woff
+│   │   │   └── glyphicons-halflings-regular.woff2
+│   │   └── js
+│   │       ├── bootstrap.js
+│   │       ├── bootstrap.min.js
+│   │       └── npm.js
+│   ├── css // STYLES APPLIED TO THE PLUGIN
+│   │   ├── card_instrument.scss
+│   │   ├── iframe.css
+│   │   ├── instruments.css
+│   │   └── terms_of_service.css
+│   ├── HTML // NOT USED IN THE PLUGIN BUT USEFUL TO MAKE NEW HTML
+│   │   ├── carte.html
+│   │   ├── terms_of_service_boostrap.html
+│   │   ├── terms_of_service.html
+│   │   └── terms_of_service_rounded.html
+│   ├── img // FOLDER CONTAINING THE SURVEY IMAGES
+│   │   ├── loader.gif
+│   │   ├── ma_taille_et_mon_poids.jpg
+│   │   ├── mes_donnes_personnelles.jpg
+│   │   ├── mon_activit_physique.jpg
+│   │   ├── mon_activit_principale.jpg
+│   │   ├── mon_adresse.jpg
+│   │   ├── mon_quartier.jpg
+│   │   ├── mon_sommeil.jpg
+│   │   └── sant_perue.jpg
+│   └── js // FOLDER WHERE YOU STORE THE JAVASCRIPT FILES
 ├── includes // FOLDER CONTAINING THE PHP CODE TO SHOW SURVEY CARDS IN THE Questionnaire PAGE AND MAKE REST-API CALLS
-│   ├── instruments.php //Questionnaire page
-│   ├── redcap_api.php //REST-API
-│   └── update_delete_user.php // UPDATE-DELETE USER INFO
+│   ├── instruments.php //Questionnaire page
+│   ├── redcap_api.php //REST-API
+│   └── update_delete_user.php // UPDATE-DELETE USER INFO
 ├── redcap-wordpress.php // MAIN CODE WHICH IMPORT ALL includes/file.php
 └── uninstall.php //FILE WHICH ALLOWS TO UNINSTALL THE PLUGIN FROM THE WORDPRESS PLATFORM
 ``` 
 
-## Plugins
+## Wordpress Plugins
 
-## Other Wordpress plugins
+### Installed Wordpress plugins
 
 redcap-wordpress-plugin aside, other Wordpress plugins are installed : 
 
@@ -278,12 +287,18 @@ redcap-wordpress-plugin aside, other Wordpress plugins are installed :
 * **Cool timeline** : Timelines in media page
 * **WP mail SMTP** : allows to send e-mails from Infomaniak server
 
-## Installing new WordPress plugins
-For security reasons and compatibility, you will need to update WordPress and all plugins regularly. Métasanté WordPress infrastructure is based on [Bedrock](https://roots.io/bedrock/), a WordPress boilerplate with modern development tools, easier configuration, and an improved folder structure. To manage your WordPress install and plugins, Bedrock uses Composer, a PHP dependency manager which makes development more reliable and helps maintain a better Git repository.
+#### Upgrade Wordpress and plugins
 
-To upgrade, downgrade and install new plugins or Wordpress you will have to use *composer*. The composer.json file describes the dependencies of your project. Most of upgrade and downgrade commands depend on this file. 
+For security reasons and compatibility, you will need to update WordPress and all plugins regularly. Métasanté WordPress infrastructure is based on [Bedrock](https://roots.io/bedrock/), a WordPress boilerplate with modern development tools, easier configuration, and an improved folder structure. To manage your WordPress install and plugins, Bedrock uses Composer, a PHP dependency manager which makes development more reliable and helps maintain a better Git repository. To upgrade, downgrade and install new plugins or Wordpress you will have to use *composer*. The composer.json file describes the dependencies of your project. Most of upgrade and downgrade commands depend on this file. 
 
-#### New plugin
+
+* Go into **develop** branch `git checkout develop`
+* Run this command `composer update` . This last command upgrades all installed plugins to their last available version.  
+* Test locally and if you're happy with your upgrades, it's time to push the new version to production. 
+* [Deploy your changes!](#deploy-your-changes)
+
+
+#### Install plugin
 * Go into **develop** branch `git checkout develop`
 * Find your plugin in the official [PHP package repository](https://packagist.org/) or the specific [Wordpress repository](https://wpackagist.org/) which contains all themes and plugins hosted on the WordPress plugin and theme directories. 
 * Run this command with the right plugin name `composer require plugin/name`<sup>*</sup>
@@ -293,11 +308,13 @@ To upgrade, downgrade and install new plugins or Wordpress you will have to use 
 
 > <sup>*</sup> For example for the Polylang plugin run: `composer require wpackagist-plugin/polylang` and good luck :four_leaf_clover: 
 
-#### Upgrade Wordpress and plugins
+#### Uninstall plugin
 * Go into **develop** branch `git checkout develop`
-* Run this command `composer update` . This last command upgrades all installed plugins to their last available version.  
-* Test locally and if you're happy with your upgrades, it's time to push the new version to production. 
+* Run this command with the right plugin name `composer remove plugin/name`
+* Test locally and if you're happy with it, it's time to push your changes. 
 * [Deploy your changes!](#deploy-your-changes)
+
+
 
 ## External modules
 You can also develop or install custom modules for the REDCap project. REDCap provides many official custom plugins that extend REDCap default functionalities. You can find all official modules at this [link](https://redcap.vanderbilt.edu/consortium/modules/index.php).  
@@ -308,17 +325,13 @@ The redcap-geocoding module has been developed for the Métasanté project with 
 ### save-and-return-later-without-return-code
 The save-and-return-later-without-return-code module has been developed with the aim of allowing the user to save and return later during the survey without return code. The source code can be found at this [link](https://github.com/Metasante/save_and_return_later_v1.0.0). 
 
-## Unblock IP addresses
-If a user forgets three times his/her password, Métasanté blocks automatically his/her IP address. To unblock the ip address, [connect to the mysql database](#access-wordpress-database) and delete the ip address from the *vhsmx_aiowps_login_lockdown* table as follow : 
+## Unlock IP address
+If a user forgets three times his/her password, Métasanté locks automatically his/her IP address. To unlock the ip address, [connect to the mysql database](#access-wordpress-database) and delete the ip address from the *vhsmx_aiowps_login_lockdown* table as follow : 
 
 ```sql
-## Query the vhsmx_aiowps_login_lockdown table and write down the id you want to unblock
+## Query the vhsmx_aiowps_login_lockdown table and write down the id you want to unlock
 select * from vhsmx_aiowps_login_lockdown; 
 
-## Delete the line where id = #id_locked
-delete from vhsmx_aiowps_login_lockdown where id = #id_locked;
+## Delete the line where id = #id_you_want_to_unlock
+delete from vhsmx_aiowps_login_lockdown where id = #id_you_want_to_unlock;
 ```
-
-
-
-
