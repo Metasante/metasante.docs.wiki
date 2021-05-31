@@ -66,6 +66,7 @@ However, Métasanté has two main branches:
 
 Before deploying to production, you should always test your changes on the **develop** branch and then push them to the **master** branch. But how to do that? 
 
+#### Deploy your changes
 * Go to **develop** branch `git checkout develop`
 * Do your changes
 * Stage and commit your changes
@@ -280,18 +281,21 @@ For security reasons and compatibility, you will need to update WordPress and al
 
 To upgrade, downgrade and install new plugins or Wordpress you will have to use *composer*. The composer.json file describes the dependencies of your project. Most of upgrade and downgrade commands depend on this file. 
 
-#### Install new plugin
+#### New plugin
 * Go into **develop** branch `git checkout develop`
-* Find your plugin at [https://wpackagist.org/](https://wpackagist.org/)
-* composer require "wpackagist-plugin/confirm-cookies-info":"^0.1.3"
+* Find your plugin in the official [PHP package repository](https://packagist.org/) or the specific [Wordpress repository](https://wpackagist.org/) which contains all themes and plugins hosted on the WordPress plugin and theme directories. 
+* Run this command with the right plugin name `composer require plugin/name`<sup>*</sup>
+* The plugin is now ready to be installed in the [Wordpress plugins panel](https://metasante.ch/wp/wp-admin/plugins.php). Activate it
+* Test locally and if you're happy with it, it's time to push your new plugin to production. 
+* [Deploy your changes!](#deploy-your-changes)
 
-The plugin is now ready to be installed in the [Wordpress plugins panel](https://metasante.ch/wp/wp-admin/plugins.php). 
+> <sup>*</sup> For example for the Polylang plugin run: `composer require wpackagist-plugin/polylang` and good luck :four_leaf_clover: 
 
 #### Upgrade Wordpress and plugins
 * Go into **develop** branch `git checkout develop`
-* Add this command `composer update`
-
-The last command upgrades all installed plugins to their last available version.  
+* Run this command `composer update` . This last command upgrades all installed plugins to their last available version.  
+* Test locally and if you're happy with your upgrades, it's time to push the new version to production. 
+* [Deploy your changes!](#deploy-your-changes)
 
 ## External modules
  
