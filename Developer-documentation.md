@@ -101,7 +101,7 @@ Connect to the server via SSH as shown in [Server](#ssh-connection) chapter.
 2. Open the folder with Atom (or other code editors) `atom .`
 
 ## Server
-#### Infomaniak
+### Infomaniak
 
 Métasanté platform is hosted in a managed Infomaniak server where you can manage the domain name (metasante.ch), the email (stephane.joost@metasante.ch) and the hosting server. 
 
@@ -140,7 +140,7 @@ First of all, enable the new survey and change the following instrument properti
 
 
 ### Upload survey picture
-Choose the survey picture and name it as the survey name. For example:
+Choose the survey picture and name it like the survey name. For example:
 
 * Mon sommeil: mon_sommeil.jpg
 * Ma santé : ma_sant.jpg
@@ -159,7 +159,7 @@ Upload the picture to `/var/www/metasante.local/web/app/plugins/redcap-wordpress
 2. Go to metasante folder `cd metasante`
 3. Pull changes `git pull origin master`
 
-The new survey with the new image should now appear !
+The new survey with the new image should now appear!
 
 ## New study group
 As shown in [Reseacher documentation](https://github.com/romanoe/metasante.docs/wiki/Researcher-documentation#study-group), you may want to add new study groups (called Arms in REDcap) to the Métasanté project. By far, four study groups exist:
@@ -175,7 +175,7 @@ To allow users to choose the study, you need to add the study group to the dropd
 
 ![New study group](https://github.com/Metasante/metasante.docs/blob/master/gif/new_study_group.gif)
 
-You will need to apply changes also to the **redcap-wordpress-plugin** by adding a case in the [*getArm()*](https://github.com/romanoe/metasante.local/blob/bbe5c11b412d7b2dea30c35108342c1856ef6659/web/app/plugins/redcap-wordpress/includes/redcap_api.php#L548) function.  
+You will need to apply changes also to the **redcap-wordpress** by adding a case in the [*getArm()*](https://github.com/romanoe/metasante.local/blob/bbe5c11b412d7b2dea30c35108342c1856ef6659/web/app/plugins/redcap-wordpress/includes/redcap_api.php#L548) function.  
 
 For example, if you added a Test1 group, you will need to add the following line to the switch of the [*getArm()*](https://github.com/romanoe/metasante.local/blob/bbe5c11b412d7b2dea30c35108342c1856ef6659/web/app/plugins/redcap-wordpress/includes/redcap_api.php#L548) function with the corresponding number that has been previously set in REDCap: 
 
@@ -298,7 +298,10 @@ To upgrade, downgrade and install new plugins or Wordpress you will have to use 
 * [Deploy your changes!](#deploy-your-changes)
 
 ## External modules
- 
+You can also develop or install custom modules for the REDCap project. REDCap provides many official custom plugins that extend REDCap default functionalities. You can find all official modules at this [link](https://redcap.vanderbilt.edu/consortium/modules/index.php).  
+
 ### redcap-geocoding
+The redcap-geocoding module has been developed for the Métasanté project with the aim of geocoding users' addresses on the fly. The source code can be found at this [link](https://github.com/Metasante/redcap_geocoding_v1.0.0). 
 
 ### save-and-return-later-without-return-code
+The save-and-return-later-without-return-code module has been developed with the aim of allowing to save and return later without return code and with a custom message. The source code can be found at this [link](https://github.com/Metasante/save_and_return_later_v1.0.0). 
