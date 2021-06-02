@@ -146,6 +146,10 @@ Useful commands:
 * `show databases;`
 * `use metasante_wp;`
 * `show tables; `
+* Restore database `mysql -u root -p metasante_wp < [filename].sql`
+
+
+
 
 Mysql documentation : [https://dev.mysql.com/doc/](https://dev.mysql.com/doc/) 
 
