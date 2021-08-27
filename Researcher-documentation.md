@@ -63,7 +63,12 @@ To create a new study group, follow the following steps:
 
 ***
 
+***
 
+> :exclamation: **the ``Record id`` survey must be checked for ``Event 1``. ``Record id`` survey stores the unique identifier and is not visible in the Questionnaire page** :exclamation:
+
+
+***
 ![Create study group ](https://github.com/romanoe/metasante.docs/blob/master/gif/create_study_group.gif)
 
 
