@@ -72,7 +72,7 @@ Most of the time, the following commands will work<sup>2</sup> :
 * `git commit -m 'message'`
 * `git push origin master` 
 
-> <sup>2</sup> _If you have only a branch master and you love living on the line_ :skull: 
+> <sup>2</sup> _If you only have the master branch and you love living on the line_ :skull: 
 
 However, Métasanté has two main branches: 
 
