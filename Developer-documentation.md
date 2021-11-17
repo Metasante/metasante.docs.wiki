@@ -340,7 +340,7 @@ The save-and-return-later-without-return-code module has been developed with the
 ## Unlock IP address
 If a user forgets three times his/her password, Métasanté locks automatically his/her IP address. To unlock the ip address, [connect to the mysql database](#access-wordpress-database) and delete the ip address from the *vhsmx_aiowps_login_lockdown* table as follow : 
 
-```sql
+```
 ## Query the vhsmx_aiowps_login_lockdown table and write down the id you want to unlock
 select * from vhsmx_aiowps_login_lockdown; 
 
