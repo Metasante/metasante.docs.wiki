@@ -348,11 +348,21 @@ select * from vhsmx_aiowps_login_lockdown;
 delete from vhsmx_aiowps_login_lockdown where id = #id_you_want_to_unlock;
 ```
 
-## Unlock insufficient permission
-When staging the changes with `git add .`, in case the following error message appears:
+## Unlock insufficient/denied permission
+When staging the changes with `git add .`, in case the following error messages appear:
 ```
 ## error: insufficient permission for adding and object to repository database .git/objects
 ## error: web/app/plugins/redcap-wordpress/includes/your_code.php: failed to insert into database
 ## error: unable to index file 'web/app/plugins/redcap-wordpress/includes/your_code.php'
 ## fatal: updating files failed
 ```
+Use the command:
+* `sudo chmod -R 777 /var/www/metasante.local`
+
+When pushing the changes to the git repository with `git push origin develop`, the connection to the remote repository might be rejected by the server:
+``` 
+## git@github.com: Permission denied (publickey).
+## fatal: Could not read from remote repository
+``` 
+Change the remote repository's URL:
+* `git remote set-url origin https://github.com/Metasante/metasante.local.git`
