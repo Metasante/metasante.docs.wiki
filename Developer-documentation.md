@@ -350,7 +350,9 @@ delete from vhsmx_aiowps_login_lockdown where id = #id_you_want_to_unlock;
 
 ## Unlock insufficient permission
 When staging the changes with `git add .`, in case the following error message appears:
-```## error: insufficient permission for adding and object to repository database .git/objects
+```
+## error: insufficient permission for adding and object to repository database .git/objects
 ## error: web/app/plugins/redcap-wordpress/includes/your_code.php: failed to insert into database
 ## error: unable to index file 'web/app/plugins/redcap-wordpress/includes/your_code.php'
-## fatal: updating files failed```
+## fatal: updating files failed
+```
